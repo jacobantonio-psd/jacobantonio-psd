@@ -10,11 +10,11 @@
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&text=[Your+Name]&fontColor=fff&fontSize=48)
 
 <!-- INTRO — Write this like you're talking to a new friend. -->
-### Hey there! I'm [Your Name] 👋
+### Hey there! I'm Jacob Antonio 👋
 
-> [A short quote or motto that represents you — or just delete this line]
+> An eye for an eye makes the whole world blind.
 
-I'm a **[year]-year Computer Science student** at [University].
+I'm a **1st-year Computer Science student** at Angeles University Foundation.
 I love turning ideas into code, especially when it involves [your interest].
 
 ---
@@ -55,12 +55,11 @@ I love turning ideas into code, especially when it involves [your interest].
      What problem did it solve? What did you learn?          -->
 ## Featured project
 
-### [Project Name] — [one-line description]
+### [ImageSpitter] — [Carousel Maker for Instagram posts]
 
-[2–3 sentences about the project. What problem does it solve?
-Who is it for? What was the hardest part to build?]
 
-🔗 [View repo](https://github.com/yourusername/repo) &nbsp;|&nbsp; 🌐 [Live demo](https://yourproject.com)
+
+🔗 [View repo](https://github.com/jacobantonio-psd/imagesplitter) &nbsp;|&nbsp; 🌐 [Live demo](https://imagesplitter-eight.vercel.app)
 
 ---
 
@@ -69,9 +68,9 @@ Who is it for? What was the hardest part to build?]
 
 ```
 const [yourName] = {
-  pronouns:    "[he/him | she/her | they/them]",
-  university:  "[University Name]",
-  loves:       ["coding", "[hobby]", "[hobby]"],
+  pronouns:    he/him,
+  university:  Angeles University Foundation,
+  loves:       Graphic Design,
   currentMood: "[your current mood or status]",
   askMeAbout:  ["[topic]", "[topic]", "[topic]"]
 }
