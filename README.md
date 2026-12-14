@@ -67,13 +67,13 @@ I love turning ideas into code, especially when it involves [your interest].
 ## A little more about me
 
 ```
-const [yourName] = {
+Jacob Antonio
   pronouns:    he/him,
   university:  Angeles University Foundation,
   loves:       Graphic Design,
   currentMood: "[your current mood or status]",
   askMeAbout:  ["[topic]", "[topic]", "[topic]"]
-}
+
 ```
 
 ---
